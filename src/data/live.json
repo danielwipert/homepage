@@ -1,20 +1,20 @@
 {
   "openrouter": {
-    "dataWeek": "2026-W47",
-    "weekLabel": "2026-W47",
-    "openShare": 0.8322,
+    "dataWeek": "2026-W48",
+    "weekLabel": "2026-W48",
+    "openShare": 0.8066,
     "topLab": {
-      "name": "Tencent",
-      "share": 0.3859
+      "name": "DeepSeek",
+      "share": 0.4838
     }
   },
   "metro": {
-    "asOf": "2026-11-23",
+    "asOf": "2026-11-30",
     "count": 50,
     "top": {
       "city": "St. Louis",
       "short": "STL",
-      "score": 78,
+      "score": 80,
       "grade": "A+"
     },
     "bottom": [
@@ -23,5 +23,5 @@
       "Grand Rapids"
     ]
   },
-  "refreshedAt": "2026-11-24T02:16Z"
+  "refreshedAt": "2026-12-01T05:51Z"
 }
