@@ -79,6 +79,7 @@ All decisions made on 2026-11-11, one gate at a time.
 | 51 | "Start here" shelf: AI Operations Management, Feral AI: An Origin Story, Chorus AI framework, AI Governance Has a Cost Problem, Liberating Agentic AI Through Limitation, Start Here... What is AI, really? (2026-11-15) | Dan's big original ideas, lined up with the Work page | `featured:` in each post |
 | 52 | Article pages get a New Yorker-style magazine layout: centered masthead (topic, headline, byline, double rule), margin column (date, reading time, topics, LinkedIn), IBM Plex Serif text, Fraunces headlines, orange first letter with small-caps first line, ❦ section ornaments, ■ end mark (2026-11-15) | Dan loves the New Yorker, the FT, and IBM Plex; wanted the pages jazzed up | `src/pages/writing/[slug].astro` |
 | 53 | Muted "faded mid-century" palette site-wide: ivory paper, warm orange (#E06A33, kept punchy), ochre, dusty teal, plum tiles instead of violet, sage Writing band, softer card shadows (2026-11-17) | Dan wanted FT-style restraint: color with character, not overwhelming | `src/styles/global.css` |
+| 54 | Metro Economic Health Report moves to metros.danielwipert.com; the existing Weekly Trackers card now links there (2026-12-05) | Report lives under Dan's own domain; links from the homepage help its SEO | `src/content/projects/metro-economic-health.md`, `city.economic.health` repo |
 
 ## Open items
 

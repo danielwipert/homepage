@@ -8,7 +8,7 @@ order: 2
 status: shipped
 chorus: false
 stack: [Python, BLS, Census, FRED, Realtor.com]
-siteUrl: https://danielwipert.github.io/city.economic.health/index.html
+siteUrl: https://metros.danielwipert.com/
 siteLabel: See the rankings
 stat: SLC
 statLabel: TOP METRO
