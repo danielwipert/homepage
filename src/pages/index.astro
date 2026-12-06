@@ -45,6 +45,7 @@ const depts = [
   { num: '02', name: 'CHORUS AI SYSTEMS', what: `${chorus.length} working systems`, href: '#chorus' },
   { num: '03', name: 'WEEKLY TRACKERS', what: 'Live public data', href: '#trackers' },
   { num: '04', name: 'WRITING', what: 'Essays and notes', href: '#writing' },
+  { num: '05', name: 'OFF THE CLOCK', what: 'Music and film lists', href: '#off-the-clock' },
 ];
 
 const site = {
@@ -165,6 +166,33 @@ const site = {
       </div>
     </div>
   </section>
+  <!-- OFF THE CLOCK -->
+  <section id="off-the-clock" class="wrap section" style="padding-bottom: 88px;">
+    <div class="section-head">
+      <Plate dept="05" title="Off the Clock" />
+      <p class="intro"><span>Not everything is AI. My year-end lists of the music and films I loved.</span></p>
+    </div>
+    <div class="otc-grid">
+      <a href="https://unchartedtracks.danielwipert.com/" class="otc lift">
+        <div class="otc-num otc-music"><span>50</span></div>
+        <div class="otc-text">
+          <div class="otc-kicker">MUSIC · UNCHARTED TRACKS</div>
+          <h3>Top 50 Songs of 2026</h3>
+          <p>Deep cuts and favorites, one song at a time.</p>
+          <span class="otc-url">unchartedtracks.danielwipert.com →</span>
+        </div>
+      </a>
+      <a href="https://film.danielwipert.com/" class="otc lift">
+        <div class="otc-num otc-film"><span>20</span></div>
+        <div class="otc-text">
+          <div class="otc-kicker">FILM</div>
+          <h3>Top 20 Films of 2026</h3>
+          <p>The year's best films, with a program note for each.</p>
+          <span class="otc-url">film.danielwipert.com →</span>
+        </div>
+      </a>
+    </div>
+  </section>
 </Base>
 
 <script type="application/json" id="term-data" set:html={JSON.stringify(termData)}></script>
@@ -174,6 +202,16 @@ const site = {
 </script>
 
 <style>
+  .otc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; }
+  .otc { display: flex; gap: 22px; align-items: stretch; background: var(--surface); border: 2px solid var(--ink); border-radius: 22px; padding: 18px; box-shadow: 6px 6px 0 var(--ink); color: var(--ink); text-decoration: none; }
+  .otc-num { flex: 0 0 132px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 800; font-size: 64px; color: #FBF9F4; letter-spacing: -2px; }
+  .otc-music { background: var(--teal) radial-gradient(circle, rgba(0,0,0,.28) 1.6px, transparent 1.9px) 0 0 / 7px 7px; }
+  .otc-film { background: var(--orange) radial-gradient(circle, rgba(0,0,0,.28) 1.6px, transparent 1.9px) 0 0 / 7px 7px; }
+  .otc-text { min-width: 0; padding: 4px 0; }
+  .otc-kicker { font-family: var(--font-mono); font-size: 12px; letter-spacing: 2.5px; color: var(--muted); }
+  .otc h3 { margin: 8px 0 6px; font-family: var(--font-display); font-weight: 800; font-size: 28px; line-height: 1.05; letter-spacing: -0.5px; }
+  .otc p { margin: 0 0 12px; font-size: 18px; line-height: 1.4; }
+  .otc-url { font-family: var(--font-mono); font-size: 13px; color: var(--orange-text); }
   .section { padding-top: 88px; padding-bottom: 40px; }
 
   .hero { position: relative; overflow: hidden; border-bottom: 2px solid var(--ink); }

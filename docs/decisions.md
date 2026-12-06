@@ -80,6 +80,7 @@ All decisions made on 2026-11-11, one gate at a time.
 | 52 | Article pages get a New Yorker-style magazine layout: centered masthead (topic, headline, byline, double rule), margin column (date, reading time, topics, LinkedIn), IBM Plex Serif text, Fraunces headlines, orange first letter with small-caps first line, ❦ section ornaments, ■ end mark (2026-11-15) | Dan loves the New Yorker, the FT, and IBM Plex; wanted the pages jazzed up | `src/pages/writing/[slug].astro` |
 | 53 | Muted "faded mid-century" palette site-wide: ivory paper, warm orange (#E06A33, kept punchy), ochre, dusty teal, plum tiles instead of violet, sage Writing band, softer card shadows (2026-11-17) | Dan wanted FT-style restraint: color with character, not overwhelming | `src/styles/global.css` |
 | 54 | Metro Economic Health Report moves to metros.danielwipert.com; the existing Weekly Trackers card now links there (2026-12-05) | Report lives under Dan's own domain; links from the homepage help its SEO | `src/content/projects/metro-economic-health.md`, `city.economic.health` repo |
+| 55 | Personal year-end lists linked from the hub: new "Off the Clock" section (Dept. 05) on the homepage with cards for Top 50 Songs (unchartedtracks.danielwipert.com) and Top 20 Films (film.danielwipert.com), plus MUSIC and FILM links in the footer's Elsewhere row on every page (2026-12-06) | Front-door spot for both subdomains, kept apart from the AI work; footer links on every page help search engines find them | `src/pages/index.astro`, `src/layouts/Base.astro` |
 
 ## Open items
 
