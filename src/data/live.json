@@ -1,27 +1,27 @@
 {
   "openrouter": {
-    "dataWeek": "2026-W49",
-    "weekLabel": "2026-W49",
-    "openShare": 0.7468,
+    "dataWeek": "2026-W50",
+    "weekLabel": "2026-W50",
+    "openShare": 0.6774,
     "topLab": {
       "name": "DeepSeek",
-      "share": 0.4726
+      "share": 0.4249
     }
   },
   "metro": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-15",
     "count": 50,
     "top": {
       "city": "St. Louis",
       "short": "STL",
-      "score": 82,
+      "score": 81,
       "grade": "A+"
     },
     "bottom": [
       "Denver",
-      "Richmond",
-      "Riverside"
+      "Riverside",
+      "Richmond"
     ]
   },
-  "refreshedAt": "2026-12-08T04:26Z"
+  "refreshedAt": "2026-12-15T12:02Z"
 }
